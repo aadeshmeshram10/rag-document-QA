@@ -1,0 +1,6 @@
+chromadb
+langchain-community
+langchain-groq
+langchain-text-splitters
+pymupdf
+sentence-transformers
